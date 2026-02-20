@@ -1,0 +1,7 @@
+{
+  "name": "SenFleet - Gestion de Flotte Intelligente",
+  "description": "Une plateforme moderne de gestion de flotte pour suivre les versements, les dépenses et la rentabilité des véhicules, incluant la gestion numérisée des documents de maintenance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
